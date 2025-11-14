@@ -12,16 +12,11 @@ public class H2_main {
         int input = 10;
 
 
-        if (input == 11 || input == 10 ){
-            x = true;
-        } else {x = false;}
+        x = (input == 10 || input == 11);
+        y = (input ==  1 || input == 11);
 
-        if (input == 11 || input == 1 ){
-            y = true;
-        } else {y = false;}
-
-        boolean e1 = x == true;
-        boolean e2 = y == true;
+        boolean e1 = x;
+        boolean e2 = y;
         boolean e3 = x != y;
 
         a = false;
@@ -32,19 +27,8 @@ public class H2_main {
         if (e1 || e3){
             b = true;
         }
+        c = !y;
 
-        if (x && y){
-            c = false;
-        }
-        if (!x && !y){
-            c = true;
-        }
-        if (x && !y){
-            c = true;
-        }
-        if (!x && y){
-            c = false;
-        }
         /*
         System.out.print(x);
         System.out.print(y);

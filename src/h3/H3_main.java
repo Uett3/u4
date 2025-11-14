@@ -7,12 +7,11 @@ public class H3_main {
         double celsiusDouble = 14.2;
         double fahrenheitDouble = 1;
 
-        fahrenheitFloat = ((celsiusFloat * 9)/5) +32;
-        fahrenheitDouble = ((celsiusDouble * 9)/5) +32;
-/*
-        System.out.println(fahrenheitFloat);
-        System.out.println(fahrenheitDouble);
+        fahrenheitFloat = celsiusFloat * 9/5 +32;
+        fahrenheitDouble = celsiusDouble * 9/5 +32;
 
- */
+
+
+
     }
 }
